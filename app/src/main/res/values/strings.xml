@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">المكتبة</string>
+    <string name="tab_documents">المكتبة</string>
+    <string name="tab_settings">الإعدادات</string>
+</resources>
